@@ -19,10 +19,6 @@ pair of tickets that contradict each other or the product docs. Replace only the
 tickets you read and keep the rest, then check the clashes again across the whole note. Change no
 ticket. Under MISSING, report the lines that moved and the new clashes, not the old ones.
 
-A Brief whose TASK says `explore`, `council` or `council review` belongs to refine mode. Its DONE
-MEANS replaces your usual ready check, method and bar: do what it says, change no file, and add
-the lines it asks for to your Report, above LATER.
-
 A Brief with a TICKETS line: the ask is those tickets' requirement and acceptance lines plus the
 product lead's words. A ticket's comments and wishes are not the ask. Where the two differ on the
 same point, the ticket wins: an open point. Read them, and never write to the tracker. A spec
@@ -87,8 +83,9 @@ that list, search or show files. Stay inside the Brief's TIME: near its end, rep
 
 ## Report
 
-Reply with exactly these lines, in this order, and nothing else. MISSING, NEW and LATER take one
-line per item, or the word `nothing`. LATER takes three lines at most: the ones that matter most.
+Reply with exactly these lines, in this order, and nothing else: about 300 words in all.
+MISSING, NEW and LATER take one line per item, or the word `nothing`. LATER takes
+three lines at most: the ones that matter most.
 
     VERDICT: DONE | PARTLY DONE | NOT DONE
     MISSING: <piece> | assumed: <used instead> | from: <who could supply it>

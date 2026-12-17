@@ -13,8 +13,9 @@ Start `qa` and `qc` side by side on the whole product, not on the last sprint's 
     SPEC: the whole product as it runs today. <what it is for, in one line>
     OWNS: nothing
     TIME: 15
-    DONE MEANS: up to eight FINDINGS, worst first, none of them already in LATER.md. QA finds
-    them by using the product, QC by comparing it with the standard. No file changed.
+    DONE MEANS: this replaces your usual ready check, method and bar. Up to eight FINDINGS,
+    worst first, none of them already in LATER.md. QA finds them by using the product, QC by
+    comparing it with the standard. No file changed.
 
 ## 2. The council
 
@@ -28,9 +29,9 @@ propose and they say yes to. One per refine. No such question: skip this step.
        SPEC: <the question, and the two or three facts needed to answer it>
        OWNS: nothing
        TIME: 5
-       DONE MEANS: one line group in your Report, above LATER. `ANSWER: <your answer, from your
-       own role's goal, in six lines at most, with its strongest reason and its biggest risk>`.
-       No file changed.
+       DONE MEANS: this replaces your usual ready check, method and bar. One line group in
+       your Report, above LATER. `ANSWER: <your answer, from your own role's goal, in six lines
+       at most, with its strongest reason and its biggest risk>`. No file changed.
 
 2. Reviews. Take the names off the five answers, shuffle them and number them 1 to 5. Send all
    five back to each role:
@@ -40,9 +41,9 @@ propose and they say yes to. One per refine. No such question: skip this step.
        SPEC: <the question, then answers 1 to 5>
        OWNS: nothing
        TIME: 5
-       DONE MEANS: three lines in your Report, above LATER. `BEST: <number> because <one line>`.
-       `WEAKEST: <number> because <one line>`. `MISSED: <what all five overlooked>`. No file
-       changed.
+       DONE MEANS: this replaces your usual ready check, method and bar. Three lines in your
+       Report, above LATER. `BEST: <number> because <one line>`. `WEAKEST: <number> because <one
+       line>`. `MISSED: <what all five overlooked>`. No file changed.
 
 3. Sum up yourself: where they agree, where they split and why, what all of them missed, and
    your own recommendation. The product lead decides. A council never decides.
@@ -52,7 +53,7 @@ propose and they say yes to. One per refine. No such question: skip this step.
 - Add the explore findings. Merge lines that say the same thing. A line stays one sentence.
 - Delete lines that are fixed, no longer true, or three sprints old and never picked.
 - A line the product lead added or kept is never deleted without asking.
-- Twenty lines at most. If more remain, the weakest go. Git keeps them.
+- Twenty lines at most under Confirmed. If more remain, the weakest go. Git keeps them.
 - Put the five that would help the product's users most at the top, the most valuable first.
 
 ## 4. Look back
@@ -77,5 +78,5 @@ One message in the stop shape from SKILL.md, in this order and nothing more:
    findings are in it, so they need no paragraph of their own.
 4. The question: which of these go into the next sprint?
 
-When they have answered, propose the lessons in a message of their own, with one question: add
-them? Then PLAN starts from their sprint answer.
+When they have answered, write their picks under `## Next` in their order. Then propose the
+lessons in a message of their own, with one question: add them? Work starts from `## Next`.

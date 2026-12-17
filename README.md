@@ -3,8 +3,8 @@
 An AI product team for Claude Code.
 
 You talk to one lead, the orchestrator. It runs a team of five roles that takes work from idea to
-shipped, in sprints with a fixed scope. You step in twice per sprint: to approve the plan, and to
-review what shipped.
+shipped. Big work runs as a sprint with a fixed scope, where you step in twice: to approve the
+plan, and to review what shipped. Small fixes run as a quick batch, with no plan to approve.
 
 ## The team
 
@@ -21,11 +21,24 @@ review what shipped.
    approve.
 2. **Build.** The Designer and the Developer work only on the sprint's tasks. Anything else they
    spot goes on a list for later.
-3. **Check.** QA and QC check each task. A task that fails goes back to its builder.
+3. **Check.** Once, when the tasks are built: QA tests the result, and QC compares it with your
+   project's standard if it has one. What fails goes back to the role that built it.
 4. **Ship.** The orchestrator reports, and you review.
 
 An idea you mention in the middle of a sprint is noted, not built. At the end you decide whether
 to keep it.
+
+## Small fixes
+
+Ask for a few small fixes and the team runs a quick batch: no specs, no plan stop. The fixes are
+built at once, checked once when all of them are in, and you get one short message.
+
+## What carries over
+
+Whatever you agree should come next goes on a short list in your project's notes. A new session
+opens by reading it back to you, so nothing promised is lost between chats.
+
+Each role gets one exact task and closes when it is done. Nothing is left running.
 
 When your project keeps its requirements in a tracker such as Jira, name the tickets and the team
 reads them. The tracker says what is wanted. The spec says what was agreed for this sprint, and
@@ -70,13 +83,12 @@ The command is then `/orchestrator-next`, and it exists in that project only.
 
 Open Claude Code in your project, type `/orchestrator`, and say what you want from the sprint.
 
-The team keeps two notes in your project, `SPRINT.md` and `LATER.md`, plus short specs while a
-sprint runs. They go in the folder your project's instructions name, or in `docs/`. It commits
+The team keeps two notes in your project, `SPRINT.md` (the work that is running) and `LATER.md`
+(what comes next, and what was spotted), plus short specs while a sprint runs. They go in the folder your project's instructions name, or in `docs/`. It commits
 its work locally and never pushes. With your yes, it adds what it learned and what you decided
 to your project's instructions file.
 
-Each role runs on Opus. A sprint of three small tasks takes about fifteen helper runs, and a
-refine pass with a council about twelve more.
+Each role runs on Opus. At most two build or test at the same time.
 
 ## Remove
 
@@ -85,7 +97,7 @@ Delete the link `~/.claude/skills/orchestrator`, and the links `ba.md`, `designe
 
 ## Status
 
-Second version. It has run full sprints and refine passes on small practice projects.
+Fourth version. Shaped by three weeks of use on real projects.
 
 ## Licence
 

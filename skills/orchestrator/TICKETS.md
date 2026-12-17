@@ -16,6 +16,11 @@ Read this when the product lead names tickets, or the project's instructions nam
 - Work comes only from tickets the product lead names or approves. With none named, the ask is
   their words. If they say to take the next tickets, propose a set that fits the time box and let
   them approve it at STOP 1. A ticket that holds other tickets: ask which they mean.
+- Named tickets that are all small can run as a quick batch ("take the next tickets"
+  is always a sprint). Read them yourself: the board is not read for a batch. A clash between a
+  ticket and their words is the one question you ask. Every acceptance line goes into the task's
+  done means. The done message stands in for every stop this file names: it says which tickets
+  passed and what to change in the tracker, and a ticket with a `DIFFERS:` line has not passed.
 
 ## Reading them
 
